@@ -1,0 +1,1 @@
+if (other.d_pow >= 4) {instance_destroy(other)}

@@ -1,0 +1,1 @@
+if (d_pow == 5) {instance_create_depth(x,y,10,Obj_item)}
